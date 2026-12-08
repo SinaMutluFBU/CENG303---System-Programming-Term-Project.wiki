@@ -4,7 +4,7 @@
 - stop.sh / status.sh / reset.sh / push.sh – all shellcheck clean
 - Multi-stage Dockerfile, hardened app container (non-root uid 10001, read-only, no capabilities)
 - ./sis wrapper using docker exec
-- First Docker Hub image (amd64 + arm64): https://hub.docker.com/r/KULLANICI_ADIN/sis-project-app
+- First Docker Hub image (amd64 + arm64): https://hub.docker.com/r/sinamutlufbu/sis-project-app
 ## Verified
 - start.sh twice in a row: second run reuses everything, no errors
 - stop.sh keeps the data volume; reset.sh asks for confirmation
